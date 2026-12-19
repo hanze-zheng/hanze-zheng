@@ -2,7 +2,7 @@
 
 <!-- Dynamic Typing Header -->
 <a href="https://github.com/hanze-zheng">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=85&lines=Hi+there%2C+I'm+Hanze+Zheng+%F0%9F%91%8B;CS+'28+%7C+AI+Agent+%26+RAG+Developer+%7C+Java+%26+Python" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=85&lines=Hi+there%2C+I'm+Hanze+Zheng+%F0%9F%91%8B;AI+Application+Developer+%7C+Reader+of+The+Art+of+War" alt="Typing SVG" />
 </a>
 
 <p>
