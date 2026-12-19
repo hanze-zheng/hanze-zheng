@@ -16,10 +16,11 @@
 
 ### 🧑‍💻 About Me / 关于我
 
-- 🎓 **CS '28** — 计算机科学本科生，专注于 **AI Agent / RAG** 工程化与全栈/后端系统开发
-- 🛠️ Building intelligent agent workflows & full-stack services with **Java (Spring Boot, LangGraph4j)** and **Python**
-- 🔬 Exploring **MCP (Model Context Protocol)**, **RAG pipelines**, and **LLM Evaluation (Eval)**
-- 🌱 Currently open to **AI Engineering / Agent / Backend Internships**（欢迎交流合作与实习机会！）
+> *"知彼知己，百战不殆。" — 《孙子兵法》*  
+> *"Know the terrain, master the craft — applying timeless strategy to modern AI engineering."*
+
+- 📜 **《孙子兵法》读者 / Reader of *The Art of War*** — 喜欢从古典战略智慧中汲取系统思维与架构设计的灵感
+- 🤖 **研究 AI 应用开发 / AI Application Development** — 专注于将大模型能力转化为实用、优雅、可落地的智能应用与工程系统
 
 ---
 
